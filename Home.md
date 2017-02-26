@@ -12,7 +12,7 @@ Now, we have to activate the donation agents we want to use. To do so:
 * For each agent you want to use, substitute "false" by "true"
 * Save file and exit (in nano: Ctrl-O, return, Ctrl-X)
 
-Most agents require some additional configuration. See agent-specific information from the [[List of donation agents|list-of-donation-agents][List of Donation Agents](list-of-donation-agents)
+Most agents require some additional configuration. See agent-specific information from the [List of Donation Agents](list-of-donation-agents)
 
 # Scan for Available Sensors
 Once the different agents are configured, let all agents scan for available data points:
@@ -28,7 +28,7 @@ Once the discovery process is finished, you can choose and configure sensors for
 ** measurand - specifies what the sensor actually measures (temperature, humidity, ...). Depending on the donation agent and the sensor type, this field might be empty or pre-filled
 ** unit - specifies the unit of measurements (celsius, percent, ...). Depending on the donation agent and the sensor type, this field might be empty or pre-filled
 * Identify the sensors that you actually want to donate from. For each of these, make the following changes:
-** If not properly filled automatically, set the "measurand"- and the "unit"-parameter to what the respective sensor actually measures. For possible options see the [[list of available measurands and units|list-of-measurands-and-units]
+** If not properly filled automatically, set the "measurand"- and the "unit"-parameter to what the respective sensor actually measures. For possible options see the [list of available measurands and units](list-of-measurands-and-units)
 ** set remote_id to "create" to automatically create a sensor on the opensense.network platform according to the above two settings on next startup
 * Save and exit
 # Restarting
