@@ -23,13 +23,13 @@ Once the different agents are configured, let all agents scan for available data
 Once the discovery process is finished, you can choose and configure sensors for donation. This is done separately in the agent-specific config file. For instance, to donate sensor data from an OpenHAB Agent, do the following steps:
 * Edit agent-specific config file, e.g., sudo nano /opt/opensensenet/config/openhabagent.config.json
 * Look for a section of the config-file named "sensor_mappings". Here, you will find several entries - typically one per discovered sensor - each specifying some parameters for this sensor. We are particularly interested in the following:
-** local_id - should be pre-filled with the local sensor id as found during discovery. This lets you know which sensor this configuration part refers to.
-** remote_id - this is the remote_id to be used on the opensense.network platform. We will configure this in the next step (see below).
-** measurand - specifies what the sensor actually measures (temperature, humidity, ...). Depending on the donation agent and the sensor type, this field might be empty or pre-filled
-** unit - specifies the unit of measurements (celsius, percent, ...). Depending on the donation agent and the sensor type, this field might be empty or pre-filled
+    * local_id - should be pre-filled with the local sensor id as found during discovery. This lets you know which sensor this configuration part refers to.
+    * remote_id - this is the remote_id to be used on the opensense.network platform. We will configure this in the next step (see below).
+    * measurand - specifies what the sensor actually measures (temperature, humidity, ...). Depending on the donation agent and the sensor type, this field might be empty or pre-filled
+    * unit - specifies the unit of measurements (celsius, percent, ...). Depending on the donation agent and the sensor type, this field might be empty or pre-filled
 * Identify the sensors that you actually want to donate from. For each of these, make the following changes:
-** If not properly filled automatically, set the "measurand"- and the "unit"-parameter to what the respective sensor actually measures. For possible options see the [list of available measurands and units](list-of-measurands-and-units)
-** set remote_id to "create" to automatically create a sensor on the opensense.network platform according to the above two settings on next startup
+    * If not properly filled automatically, set the "measurand"- and the "unit"-parameter to what the respective sensor actually measures. For possible options see the [list of available measurands and units](list-of-measurands-and-units)
+    * Set remote_id to "create" to automatically create a sensor on the opensense.network platform according to the above two settings on next startup
 * Save and exit
 # Restarting
 Almost done! Now we just have to restart the whole thing to get data donation up and running:
