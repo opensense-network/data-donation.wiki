@@ -39,4 +39,4 @@ Once the discovery process is finished, you can choose and configure sensors for
 
 # Restarting
 Almost done! Now we just have to restart the whole thing to get data donation up and running:
-* `sudo service opensensenet-donation discover`
+* `sudo service opensensenet-donation restart`
