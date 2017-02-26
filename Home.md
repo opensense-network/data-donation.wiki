@@ -8,7 +8,8 @@ We assume an existing Linux installation (eg, on a RaspberryPi or similar) that 
 
 # Basic Configuration
 * If you don't already have a user on the opensense.network platform, create one.
-* Edit the general config-file, e.g., sudo nano /opt/opensensenet/config/opensensenet.config.json
+* Edit the general config-file, e.g., 
+>sudo nano /opt/opensensenet/config/opensensenet.config.json
 * Set the parameters "username" and "password" according to your account
 * Save and exit (in nano: Ctrl-O, return, Ctrl-X)
 
