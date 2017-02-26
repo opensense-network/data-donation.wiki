@@ -6,11 +6,17 @@ We assume an existing Linux installation (eg, on a RaspberryPi or similar) that 
 * chmod 775 install-opensensenet-donation.sh 
 * ./install-opensensenet-donation.sh 
 
+# Basic Configuration
+* If you don't already have a user on the opensense.network platform, create one.
+* Edit the general config-file, e.g., sudo nano /opt/opensensenet/config/opensensenet.config.json
+* Set the parameters "username" and "password" according to your account
+* Save and exit (in nano: Ctrl-O, return, Ctrl-X)
+
 # Activate Donation Agents
 Now, we have to activate the donation agents we want to use. To do so:
 * Edit the config file for agent activation, e.g., sudo nano /opt/opensensenet/config/opensensenet-donation.config.json
 * For each agent you want to use, substitute "false" by "true"
-* Save file and exit (in nano: Ctrl-O, return, Ctrl-X)
+* Save file and exit 
 
 Most agents require some additional configuration. See agent-specific information from the [List of Donation Agents](list-of-donation-agents)
 
