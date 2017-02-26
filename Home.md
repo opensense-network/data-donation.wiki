@@ -37,6 +37,7 @@ Once the discovery process is finished, you can choose and configure sensors for
     * If not properly filled automatically, set the "measurand"- and the "unit"-parameter to what the respective sensor actually measures. For possible options see the [list of available measurands and units](list-of-measurands-and-units)
     * Set remote_id to "create" to automatically create a sensor on the opensense.network platform according to the above two settings on next startup
 * Save and exit
+
 # Restarting
 Almost done! Now we just have to restart the whole thing to get data donation up and running:
 * sudo service opensensenet-donation discover
