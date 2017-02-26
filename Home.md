@@ -12,7 +12,7 @@ Now, we have to activate the donation agents we want to use. To do so:
 * For each agent you want to use, substitute "false" by "true"
 * Save file and exit (in nano: Ctrl-O, return, Ctrl-X)
 
-Most agents require some additional configuration. See agent-specific information from the [[List of donation agents|list-of-donation-agents]
+Most agents require some additional configuration. See agent-specific information from the [[List of donation agents|list-of-donation-agents][List of Donation Agents](list-of-donation-agents)
 
 # Scan for Available Sensors
 Once the different agents are configured, let all agents scan for available data points:
