@@ -1,3 +1,5 @@
+OpenSense.network maintains a curated list of well-defined measurands and units. Currently provided measurands and units are listed below. In case you feel the need for additional measurands and/or units to be supported, contact us.
+
 * measurand "temperature"
     * unit "celsius"
 * measurand "humidity"
